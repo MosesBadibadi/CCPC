@@ -10,7 +10,14 @@ install(DIRECTORY
   models
   worlds
   launch
+  rviz
+  scripts
   DESTINATION share/${PROJECT_NAME}
+)
+
+install(PROGRAMS
+  scripts/piecewise_exploration.py
+  DESTINATION lib/${PROJECT_NAME}
 )
 
 # setup the environmental hooks for the Gazebo resource path
